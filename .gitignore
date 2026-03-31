@@ -1,0 +1,5 @@
+plugincompile/PLUGCC.exe
+plugincompile/PLUGCC.exe.config
+plugincompile/uuidgen.exe
+*.qplug
+BasicPluginFramework/

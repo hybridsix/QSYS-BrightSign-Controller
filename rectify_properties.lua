@@ -1,0 +1,11 @@
+-- =============================================================
+-- rectify_properties.lua -- BrightSign Controller
+--
+-- This hook fires after Designer loads or modifies any property.
+-- It's your chance to show/hide properties dynamically based on
+-- the current selections (e.g., hiding an IP field when a
+-- protocol choice doesn't need one). We don't have any
+-- conditional property logic at the moment, so nothing to do.
+-- =============================================================
+
+-- (intentionally empty)

@@ -1,0 +1,11 @@
+-- =============================================================
+-- pins.lua -- BrightSign Controller
+--
+-- Signal pins are used by plugins that route audio, video, or
+-- GPIO through the Q-SYS fabric. Since we're strictly a
+-- network control plugin (UDP + HTTPS), there's nothing to
+-- declare here. All external wiring happens via control pins
+-- defined in controls.lua.
+-- =============================================================
+
+-- (intentionally empty)

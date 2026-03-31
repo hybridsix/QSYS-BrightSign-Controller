@@ -1,0 +1,42 @@
+{
+  "runtime": {
+    "version": "Lua 5.3"
+  },
+  "diagnostics": {
+    "globals": [
+      "PluginInfo",
+      "PageNames",
+      "props",
+      "ctrls",
+      "pins",
+      "pages",
+      "model",
+      "components",
+      "wiring",
+      "layout",
+      "graphics",
+      "Controls",
+      "Properties",
+      "Timer",
+      "TcpSocket",
+      "UdpSocket",
+      "HttpClient",
+      "System",
+      "Notifications",
+      "Component",
+      "Design",
+      "Crypto",
+      "rapidjson",
+      "os"
+    ],
+    "disable": [
+      "duplicate-set-field"
+    ]
+  },
+  "workspace": {
+    "ignoreDir": [
+      "plugincompile",
+      "*.qplug"
+    ]
+  }
+}
