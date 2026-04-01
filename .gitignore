@@ -3,3 +3,4 @@ plugincompile/PLUGCC.exe.config
 plugincompile/uuidgen.exe
 *.qplug
 BasicPluginFramework/
+.github/
